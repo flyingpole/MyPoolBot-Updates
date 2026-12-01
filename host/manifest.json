@@ -1,8 +1,8 @@
 {
     "product":  "MyPoolBot-Host",
-    "version":  "0.3.27",
-    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-0.3.27.bin",
-    "sha256":  "BFC2D30776F5161A03C8F6ED640846E5D77EB38A8E276DEB8F335372700B8FBC",
+    "version":  "0.3.33",
+    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-0.3.33.bin",
+    "sha256":  "2A179AD23FA71905E0DD60E4807E673297FD4AF839B48932028D36F114843B49",
     "minimum_version":  "0.1.0",
-    "release_notes":  "Hardens Host OLED switch handling against noisy stray inputs and fixes the OLED Float battery icon so its bars track battery percentage."
+    "release_notes":  "Adds a working flow meter on D6 with pulses-per-liter and calibration settings and a live test panel, gallons filled today and a daily chart in gallons, selectable gallons or liters, and a selectable time zone with daylight saving on the Time page. Fixes slow web pages and missed button presses when USB is connected without a serial monitor, and stops the startup update check from stalling the Host."
 }

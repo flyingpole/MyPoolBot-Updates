@@ -1,8 +1,8 @@
 {
     "product":  "MyPoolBot-Host",
-    "version":  "0.3.34",
-    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-0.3.34.bin",
-    "sha256":  "FF9E94B8D18D34797DF200A027023E574A433D4FFD35E6BF239BE451C2F5D648",
+    "version":  "0.3.35",
+    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-0.3.35.bin",
+    "sha256":  "C09921F50B32F356FE0D21DE4CF71FFE9423109E184EB4A649DFF5DE96C139C5",
     "minimum_version":  "0.1.0",
-    "release_notes":  "Pairing window extended to 60 seconds to match the new Float Set-button pairing (hold Float Set 5 seconds, no reset needed), with updated pairing and float-level instructions."
+    "release_notes":  "No-flow safeguard (flow meter enabled): if the valve sees no water flow for 10 seconds it closes for 5 seconds and retries; if there is still no flow it closes the valve, raises error E01 (screen, dashboard, notification), and stops automatic filling until flow is detected or reboot. New status light patterns: blue/yellow = valve open with no flow, yellow = E01, red/yellow = E01 with stale Float."
 }

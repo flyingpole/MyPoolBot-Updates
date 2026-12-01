@@ -1,8 +1,8 @@
 {
     "product":  "MyPoolBot-Host",
-    "version":  "0.3.35",
-    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-0.3.35.bin",
-    "sha256":  "C09921F50B32F356FE0D21DE4CF71FFE9423109E184EB4A649DFF5DE96C139C5",
+    "version":  "0.3.36",
+    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-0.3.36.bin",
+    "sha256":  "7B7644B586E104BD2700BB8D435B3D6C00848DC7B5FE8D6C07A2FACC14BB0888",
     "minimum_version":  "0.1.0",
-    "release_notes":  "No-flow safeguard (flow meter enabled): if the valve sees no water flow for 10 seconds it closes for 5 seconds and retries; if there is still no flow it closes the valve, raises error E01 (screen, dashboard, notification), and stops automatic filling until flow is detected or reboot. New status light patterns: blue/yellow = valve open with no flow, yellow = E01, red/yellow = E01 with stale Float."
+    "release_notes":  "New Water Loss \u0026 Leak Check page: enter your city or ZIP (and optionally pool size) and MyPoolBot compares water added with local rain and evaporation, learns your pool\u0027s normal use, and notifies you of a possible leak. Includes chart, CSV download, Reset all data, and automatic 365-day data retention."
 }

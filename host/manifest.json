@@ -1,8 +1,8 @@
 {
     "product":  "MyPoolBot-Host",
-    "version":  "0.3.33",
-    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-0.3.33.bin",
-    "sha256":  "2A179AD23FA71905E0DD60E4807E673297FD4AF839B48932028D36F114843B49",
+    "version":  "0.3.34",
+    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-0.3.34.bin",
+    "sha256":  "FF9E94B8D18D34797DF200A027023E574A433D4FFD35E6BF239BE451C2F5D648",
     "minimum_version":  "0.1.0",
-    "release_notes":  "Adds a working flow meter on D6 with pulses-per-liter and calibration settings and a live test panel, gallons filled today and a daily chart in gallons, selectable gallons or liters, and a selectable time zone with daylight saving on the Time page. Fixes slow web pages and missed button presses when USB is connected without a serial monitor, and stops the startup update check from stalling the Host."
+    "release_notes":  "Pairing window extended to 60 seconds to match the new Float Set-button pairing (hold Float Set 5 seconds, no reset needed), with updated pairing and float-level instructions."
 }

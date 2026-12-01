@@ -1,8 +1,8 @@
 {
     "product":  "MyPoolBot-Float",
-    "version":  "0.1.11",
-    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/float/MyPoolBot-Float-0.1.11.bin",
-    "sha256":  "000793A80AFE76DA3489B3D54D3B8CADC95843E6181C15DCCAB0A1C21DBDFACE",
+    "version":  "0.1.13",
+    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/float/MyPoolBot-Float-0.1.13.bin",
+    "sha256":  "8A7BC252A486A9350FDC2D0519D790B40845C7F9B27E4556B7543AD87BA4280C",
     "minimum_version":  "0.1.0",
-    "release_notes":  "Rebuilds the Float firmware for the host-controlled normal and filling wake interval workflow."
+    "release_notes":  "Confirms delivery of each status report and automatically finds the Host again if it changes Wi-Fi channel, uses a shorter ACK wait, never loses a Set button press, and no longer stalls when USB is connected without a serial monitor."
 }

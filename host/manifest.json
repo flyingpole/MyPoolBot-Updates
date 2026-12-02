@@ -1,8 +1,8 @@
 {
     "product":  "MyPoolBot-Host",
-    "version":  "0.3.37",
-    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-0.3.37.bin",
-    "sha256":  "4FA73649BF4EF02E0190798C3C71FA18E3ECFEB9D651E13B26C16646572FE36A",
+    "version":  "10.3.0",
+    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-10.3.0.bin",
+    "sha256":  "59A3ECFFC1456BAEC80179A4CC2FC87BB7573EAE8FB223BDFEF3C07FA2E619F8",
     "minimum_version":  "0.1.0",
-    "release_notes":  "New valve stuck open check (error E02, flashing purple): with the flow meter enabled, water flowing while the valve is off sends a notification. Water flow error E01 now clears only when flow is detected with the valve open, not when water flows with the valve off."
+    "release_notes":  "Version renumbered to 10.3.0. Shows pool water temperature on the dashboard and screen when the optional Float temperature probe is installed. Includes the valve stuck open check (E02, flashing purple)."
 }

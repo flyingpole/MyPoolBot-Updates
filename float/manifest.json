@@ -1,8 +1,8 @@
 {
     "product":  "MyPoolBot-Float",
-    "version":  "0.1.14",
-    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/float/MyPoolBot-Float-0.1.14.bin",
-    "sha256":  "1DE333FF7E0DF43EE7E9FB36E21D21DD17162BA83F1ECDA616AED215C3114433",
+    "version":  "0.1.15",
+    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/float/MyPoolBot-Float-0.1.15.bin",
+    "sha256":  "FD0B32957AF35DCC762B07F19F434B960750DC525C478034C6B4687FF24643DA",
     "minimum_version":  "0.1.0",
-    "release_notes":  "One Set button for both jobs, with no reset or battery disconnect: tap to wake into float-level set mode (auto-exits after 10 minutes), or hold 5 seconds and release to pair for 60 seconds (tap to cancel)."
+    "release_notes":  "Battery saving restored: the Float deep sleeps between reports again (it was kept awake for debugging)."
 }

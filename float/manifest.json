@@ -1,8 +1,8 @@
 {
     "product":  "MyPoolBot-Float",
-    "version":  "0.1.15",
-    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/float/MyPoolBot-Float-0.1.15.bin",
-    "sha256":  "FD0B32957AF35DCC762B07F19F434B960750DC525C478034C6B4687FF24643DA",
+    "version":  "10.3.0",
+    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/float/MyPoolBot-Float-10.3.0.bin",
+    "sha256":  "A22AC4DCB4776D2E17EB4AC728C66C21CC15976FED866EACF7A359C7F9FA4B6F",
     "minimum_version":  "0.1.0",
-    "release_notes":  "Battery saving restored: the Float deep sleeps between reports again (it was kept awake for debugging)."
+    "release_notes":  "Version renumbered to 10.3.0. Supports an optional DS18B20 water temperature probe, detected automatically at startup. Deep sleep is on between reports."
 }

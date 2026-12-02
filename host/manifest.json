@@ -1,8 +1,8 @@
 {
     "product":  "MyPoolBot-Host",
-    "version":  "10.3.0",
-    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-10.3.0.bin",
-    "sha256":  "59A3ECFFC1456BAEC80179A4CC2FC87BB7573EAE8FB223BDFEF3C07FA2E619F8",
+    "version":  "10.3.1",
+    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-10.3.1.bin",
+    "sha256":  "7A21895240A5C940C24B0F2285473A5749A25B89B5D53A7FAC51D834775FDC5C",
     "minimum_version":  "0.1.0",
-    "release_notes":  "Version renumbered to 10.3.0. Shows pool water temperature on the dashboard and screen when the optional Float temperature probe is installed. Includes the valve stuck open check (E02, flashing purple)."
+    "release_notes":  "Float Set mode can now be watched on the Controller: the screen and the Dashboard show FULL or NEEDS WATER live while you adjust the float, so you do not need to see the Float Sensor light. Automatic filling pauses during Set mode. Also includes optional water temperature display."
 }

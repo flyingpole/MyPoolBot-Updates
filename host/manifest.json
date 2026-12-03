@@ -1,8 +1,8 @@
 {
     "product":  "MyPoolBot-Host",
-    "version":  "10.3.1",
-    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-10.3.1.bin",
-    "sha256":  "7A21895240A5C940C24B0F2285473A5749A25B89B5D53A7FAC51D834775FDC5C",
+    "version":  "10.3.2",
+    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-10.3.2.bin",
+    "sha256":  "22F740877C2A0AD83258D072D0F7FCFE2AECB3DFFBD48E20ADFFF4C89735ADF5",
     "minimum_version":  "0.1.0",
-    "release_notes":  "Float Set mode can now be watched on the Controller: the screen and the Dashboard show FULL or NEEDS WATER live while you adjust the float, so you do not need to see the Float Sensor light. Automatic filling pauses during Set mode. Also includes optional water temperature display."
+    "release_notes":  "Li-ion battery percentage now matches the Float Sensor\u0027s real range: 100% at 4.10 V (full charge) and 0% at 3.20 V (where the Float stops working). Includes Float Set mode on the Controller screen and Dashboard."
 }

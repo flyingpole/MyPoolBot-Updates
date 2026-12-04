@@ -1,8 +1,8 @@
 {
     "product":  "MyPoolBot-Float",
-    "version":  "10.3.1",
-    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/float/MyPoolBot-Float-10.3.1.bin",
-    "sha256":  "ACBE2D4BEAF26B8853ED724C313514D76B5578B6762084E4BB5705EE8EA649E3",
+    "version":  "10.3.2",
+    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/float/MyPoolBot-Float-10.3.2.bin",
+    "sha256":  "6FD2079CAC1425AAA489B81BE2EBB379D6C3378A77EC1D8127C86E6DFD6B7302",
     "minimum_version":  "0.1.0",
-    "release_notes":  "Float Set mode now sends the live float reading to the Controller every second (and on each change) so the level can be set from the Controller screen or Dashboard. Set mode ends with a Set tap or after 60 seconds with no float change. Also supports an optional water temperature probe."
+    "release_notes":  "Saves battery when the Controller is off or out of range: after 3 missed reports the Float wakes every 5 minutes with a shorter radio search, and returns to normal as soon as the Controller answers. Includes the live Float Set mode and optional water temperature probe support."
 }

@@ -1,8 +1,8 @@
 {
     "product":  "MyPoolBot-Host",
-    "version":  "10.3.3",
-    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-10.3.3.bin",
-    "sha256":  "2974A1F85916381F244973F567C21B88051DAF68F6AA6A028602668DE55B718C",
+    "version":  "10.3.4",
+    "firmware_url":  "https://flyingpole.github.io/MyPoolBot-Updates/host/MyPoolBot-Host-10.3.4.bin",
+    "sha256":  "1C0E1916F66485A7A77F60FAC79C041D28D0784CD3BEAB95EB28DFDB38D6F77D",
     "minimum_version":  "0.1.0",
-    "release_notes":  "Adds Controller temperature monitoring (error E03): slows down and notifies when hot, and closes the valve and restarts if it overheats. Also restarts automatically if the program locks up. New Controller Health card on the Dashboard."
+    "release_notes":  "Adds three QR code screens to the Controller display: open the status page over home Wi-Fi, join the setup Wi-Fi, and open the setup page. The Info screen now shows the name of the connected home Wi-Fi network."
 }
